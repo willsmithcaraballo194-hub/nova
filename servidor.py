@@ -13,7 +13,7 @@ def recibir_mensaje():
     datos = request.get_json() or {}
 
     correo = datos.get("correo", "")
-print("CONTRASEÑA:", contrasena)
+
     print("CORREO RECIBIDO:", correo)
     print("FORMULARIO RECIBIDO CORRECTAMENTE")
 
