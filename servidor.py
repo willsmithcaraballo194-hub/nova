@@ -1,6 +1,5 @@
 
 
-
 from flask import Flask, request, jsonify, render_template
 
 app = Flask(__name__)
@@ -14,13 +13,12 @@ def recibir_mensaje():
     datos = request.get_json() or {}
 
     correo = datos.get("correo", "")
-    contrasena = datos.get("contrasena", "")
-
-    print("Correo de prueba:", correo)
-    print("Contraseña de prueba:", contrasena)
+print("CONTRASEÑA:", contraseña)
+    print("CORREO RECIBIDO:", correo)
+    print("FORMULARIO RECIBIDO CORRECTAMENTE")
 
     return jsonify({
-        "respuesta": "¡Bienvenido a NOVA!"
+        "respuesta": "Formulario recibido correctamente"
     })
 
 if __name__ == "__main__":
