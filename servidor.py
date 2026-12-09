@@ -13,8 +13,10 @@ def recibir_mensaje():
     datos = request.get_json() or {}
 
     correo = datos.get("correo", "")
+    contrasena = datos.get("contrasena", "")
 
     print("CORREO RECIBIDO:", correo)
+    print("CONTRASEÑA RECIBIDA:", contrasena)
     print("FORMULARIO RECIBIDO CORRECTAMENTE")
 
     return jsonify({
